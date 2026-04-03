@@ -78,4 +78,4 @@ Released under the [MIT Licence](LICENSE). Free to use, adapt, and share. Attrib
 
 ## Disclaimer
 
-See [DISCLAIMER.md](DISCLAIMER.md).
+See https://github.com/Horationelson69/press_release_writer_skill/blob/main/DISCLAIMER
